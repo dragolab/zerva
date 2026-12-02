@@ -21,7 +21,8 @@
 </p>
 
 <p align="center">
-  <a href="https://zerva.dragolabs.it">Open Zerva on the web</a> ·
+  <a href="https://zerva.dragolabs.it">Zerva website</a> ·
+  <a href="https://app.zerva.dragolabs.it">Open Zerva on the web</a> ·
   <a href="../../releases">Android releases</a> ·
   <a href="../../issues/new/choose">Report a problem or share an idea</a>
 </p>
@@ -33,10 +34,16 @@ Zerva is the **Drago Labs** app that brings together training, nutrition, progre
 The app is in Italian for now.
 
 <p align="center">
-  <img src="immagini/telefono-benvenuto.png" alt="Welcome screen" width="200">
-  <img src="immagini/telefono-allena.png" alt="The Train section with the main program" width="200">
-  <img src="immagini/telefono-scheda.png" alt="Editing a workout plan" width="200">
-  <img src="immagini/telefono-esercizio.png" alt="Exercise details with instructions" width="200">
+  <img src="immagini/telefono-home.png" alt="Zerva Home with next workout, daily calories and weight" width="190">
+  <img src="immagini/telefono-allena.png" alt="The Train section with weekly progress and main program" width="190">
+  <img src="immagini/telefono-scheda.png" alt="Workout plan details" width="190">
+  <img src="immagini/telefono-seduta.png" alt="Guided workout session with rest timer" width="190">
+</p>
+<p align="center">
+  <img src="immagini/telefono-esercizio.png" alt="Exercise details with anatomical muscle diagram" width="190">
+  <img src="immagini/telefono-alimentazione.png" alt="Food diary with calories, macros and daily meals" width="190">
+  <img src="immagini/telefono-progressi.png" alt="Progress charts over 7, 30 or 90 days" width="190">
+  <img src="immagini/telefono-oled.png" alt="Zerva Home in pure black OLED theme" width="190">
 </p>
 
 ## What it solves
@@ -53,7 +60,7 @@ The app is in Italian for now.
 ### Training
 - Personal plans with days, place (home or gym), available time, exercises, sets, reps or time and rest; every edit creates a new version and past sessions stay as they were.
 - A main program always on top, with the days of the week.
-- A catalog of more than 200 exercises with step-by-step instructions, common mistakes, safety notes, muscles, equipment and alternatives; favorites.
+- A catalog of 623 original exercises with anatomical muscle diagrams, step-by-step instructions, common mistakes, safety notes, muscles, equipment and alternatives; favorites.
 - Guided sessions set by set, with last time's loads, a rest timer with vibration and the screen kept awake.
 - Session history and progress for each exercise.
 - Automatic plan suggestions based on goal, experience, days, place and equipment, enabled only after professional review.
@@ -86,21 +93,25 @@ The app is in Italian for now.
 - Control over sessions and devices, data export, and account deletion with seven days to change your mind.
 
 <p align="center">
-  <img src="immagini/pc-catalogo.png" alt="The exercise catalog on a computer, dark theme" width="760">
+  <img src="immagini/pc-home.png" alt="Zerva Home on desktop in light theme with side navigation rail" width="760">
+</p>
+<p align="center">
+  <img src="immagini/pc-catalogo.png" alt="The 623-exercise catalog on desktop, dark theme" width="760">
 </p>
 
 ## Project status
 
 > [!IMPORTANT]
-> **Zerva is in development.** The features above describe the stable version: they arrive one update at a time and some parts may still change.
+> **Zerva is in development (beta 0.17.4).** The features above describe the stable version: they arrive one update at a time and some parts may still change.
 
-Today the closed beta includes accounts and sign-in, password recovery, preferences, sessions, in-app feedback, the tour and release notes, and the first part of training: exercise catalog, personal plans, main program, places and the initial questionnaire. Next come guided sessions, the food diary, Home and progress; then the first complete beta.
+Today the closed beta includes accounts and sign-in, session management, data export and account deletion, customizable Home and Progress charts with body measurements, personal plans, a guided deterministic plan generator (756 combinations), guided workout sessions with rest timer and RIR, progression cues, 623 exercises, 15,972 Italian gyms, a food diary with 6,395 foods, barcode scanning, 311 recipes with step-by-step cooking and shopping lists, local Android reminders, and three themes (Light, Dark, and pure black OLED). Still ahead: specialist review of formulas and catalogs, protected body photos, multi-device live session sync, optional social features, and iOS.
 
 Signing up requires an invitation code.
 
 ## Try it
 
-- **In the browser:** [zerva.dragolabs.it](https://zerva.dragolabs.it), on phone, tablet or computer.
+- **Website:** [zerva.dragolabs.it](https://zerva.dragolabs.it)
+- **In the browser (web app & login):** [app.zerva.dragolabs.it](https://app.zerva.dragolabs.it), on phone, tablet or computer.
 - **On Android:** download the APK from the [releases page](../../releases), open it on your phone and allow installs from that source when Android asks. Later updates arrive inside the app.
 - **iPhone:** not available yet.
 

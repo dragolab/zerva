@@ -21,7 +21,8 @@
 </p>
 
 <p align="center">
-  <a href="https://zerva.dragolabs.it">Apri Zerva sul web</a> ·
+  <a href="https://zerva.dragolabs.it">Sito di Zerva</a> ·
+  <a href="https://app.zerva.dragolabs.it">Apri Zerva sul web</a> ·
   <a href="../../releases">Versioni per Android</a> ·
   <a href="../../issues/new/choose">Segnala un problema o un'idea</a>
 </p>
@@ -31,10 +32,16 @@
 Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, progressi e, se vuoi, gli amici. Funziona sul telefono Android e dal browser, anche senza rete, e i tuoi dati restano privati finché non scegli tu di condividerli.
 
 <p align="center">
-  <img src="immagini/telefono-benvenuto.png" alt="Schermata di benvenuto" width="200">
-  <img src="immagini/telefono-allena.png" alt="La sezione Allena con il programma principale" width="200">
-  <img src="immagini/telefono-scheda.png" alt="L'editor di una scheda di allenamento" width="200">
-  <img src="immagini/telefono-esercizio.png" alt="Il dettaglio di un esercizio con le istruzioni" width="200">
+  <img src="immagini/telefono-home.png" alt="Home di Zerva con prossimo allenamento, calorie del giorno e peso" width="190">
+  <img src="immagini/telefono-allena.png" alt="La sezione Allenamento con la settimana in corso e il programma principale" width="190">
+  <img src="immagini/telefono-scheda.png" alt="Dettaglio di una scheda di allenamento" width="190">
+  <img src="immagini/telefono-seduta.png" alt="Seduta guidata con timer di recupero" width="190">
+</p>
+<p align="center">
+  <img src="immagini/telefono-esercizio.png" alt="Dettaglio di un esercizio con modello anatomico e muscoli coinvolti" width="190">
+  <img src="immagini/telefono-alimentazione.png" alt="Diario alimentare con calorie, macro e pasti della giornata" width="190">
+  <img src="immagini/telefono-progressi.png" alt="Grafici dei progressi su 7, 30 o 90 giorni" width="190">
+  <img src="immagini/telefono-oled.png" alt="Home di Zerva nel tema nero puro OLED" width="190">
 </p>
 
 ## Quali problemi risolve
@@ -51,7 +58,7 @@ Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, p
 ### Allenamento
 - Schede personali con giornate, luogo (casa o palestra), tempo a disposizione, esercizi, serie, ripetizioni o tempo e recupero; ogni modifica crea una nuova versione e le sedute passate restano com'erano.
 - Programma principale sempre in cima, con le giornate della settimana.
-- Catalogo di oltre 200 esercizi con istruzioni passo passo, errori comuni, sicurezza, muscoli coinvolti, attrezzi e alternative; preferiti.
+- Catalogo di 623 esercizi originali con modello anatomico, istruzioni passo passo, errori comuni, sicurezza, muscoli coinvolti, attrezzi e alternative; preferiti.
 - Seduta guidata serie per serie, con carichi della volta precedente, timer di recupero con vibrazione e schermo sempre acceso.
 - Cronologia delle sedute e progressi per esercizio.
 - Proposta automatica di schede in base a obiettivo, esperienza, giorni, luogo e attrezzi, attivata solo dopo la revisione di professionisti.
@@ -84,21 +91,25 @@ Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, p
 - Sessioni e dispositivi sotto controllo, esportazione dei dati e cancellazione dell'account con sette giorni per ripensarci.
 
 <p align="center">
-  <img src="immagini/pc-catalogo.png" alt="Il catalogo degli esercizi sul computer, in tema scuro" width="760">
+  <img src="immagini/pc-home.png" alt="Home di Zerva sul computer in tema chiaro con barra laterale" width="760">
+</p>
+<p align="center">
+  <img src="immagini/pc-catalogo.png" alt="Il catalogo di 623 esercizi sul computer, in tema scuro" width="760">
 </p>
 
 ## Stato del progetto
 
 > [!IMPORTANT]
-> **Zerva è in sviluppo.** Le funzioni elencate sopra descrivono la versione stabile: arrivano un aggiornamento dopo l'altro e alcune parti possono ancora cambiare.
+> **Zerva è in sviluppo (beta 0.17.4).** Le funzioni elencate sopra descrivono la versione stabile: arrivano un aggiornamento dopo l'altro e alcune parti possono ancora cambiare.
 
-Oggi la beta chiusa comprende account e accesso, recupero della password, preferenze, sessioni, invio di feedback, guida e novità, e la prima parte dell'allenamento: catalogo esercizi, schede personali, programma principale, luoghi e questionario iniziale. Le prossime tappe sono la seduta guidata, il diario alimentare, la Home e i progressi; poi la prima beta completa.
+Oggi la beta chiusa comprende account e accesso, gestione delle sessioni, export e cancellazione account, Home e Progressi personalizzabili con grafici e misure del corpo, schede personali, generatore guidato (756 combinazioni), sedute guidate con timer di recupero e RIR, progressione, catalogo di 623 esercizi, 15.972 palestre italiane, diario alimentare con 6.395 alimenti, scanner del codice a barre, 311 ricette con preparazione passo passo e lista della spesa, promemoria locali Android e tre temi (Chiaro, Scuro e Nero puro OLED). Restano in arrivo la revisione specialistica di motori e cataloghi, le foto del corpo protette, la sincronizzazione multi-dispositivo della seduta, la parte social facoltativa e iOS.
 
 Per registrarsi serve un codice d'invito.
 
 ## Come provarla
 
-- **Dal browser:** [zerva.dragolabs.it](https://zerva.dragolabs.it), su telefono, tablet o computer.
+- **Sito vetrina:** [zerva.dragolabs.it](https://zerva.dragolabs.it)
+- **Dal browser (app e accesso):** [app.zerva.dragolabs.it](https://app.zerva.dragolabs.it), su telefono, tablet o computer.
 - **Su Android:** scarica l'APK dalla [pagina delle versioni](../../releases), aprilo sul telefono e consenti l'installazione da quella fonte quando Android lo chiede. Gli aggiornamenti successivi arrivano da soli dentro l'app.
 - **iPhone:** non ancora disponibile.
 
