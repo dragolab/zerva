@@ -33,16 +33,19 @@
 Zerva is the **Drago Labs** app that brings together training, nutrition, progress and, if you want, your friends. It runs on Android phones and in the browser, in Italian and English, works without a connection, and your data stays private until you choose to share it.
 
 <p align="center">
-  <img src="immagini/telefono-home.png" alt="Zerva Home with next workout, daily calories and weight" width="190">
-  <img src="immagini/telefono-allena.png" alt="The Train section with weekly progress and main program" width="190">
-  <img src="immagini/telefono-scheda.png" alt="Workout plan details" width="190">
-  <img src="immagini/telefono-seduta.png" alt="Guided workout session with rest timer" width="190">
+  <img src="immagini/telefono-home.png" alt="Zerva Home with next workout, daily calories and weight" width="210">
+  <img src="immagini/telefono-allena.png" alt="The Train section with weekly progress and main program" width="210">
+  <img src="immagini/telefono-seduta.png" alt="Guided workout session with rest timer" width="210">
 </p>
 <p align="center">
-  <img src="immagini/telefono-esercizio.png" alt="Exercise details with anatomical muscle diagram" width="190">
-  <img src="immagini/telefono-alimentazione.png" alt="Food diary with calories, macros and daily meals" width="190">
-  <img src="immagini/telefono-progressi.png" alt="Progress charts over 7, 30 or 90 days" width="190">
-  <img src="immagini/telefono-oled.png" alt="Zerva Home in pure black OLED theme" width="190">
+  <img src="immagini/telefono-esercizio.png" alt="Exercise details with anatomical muscle diagram" width="210">
+  <img src="immagini/telefono-alimentazione.png" alt="Food diary with calories, macros and daily meals" width="210">
+  <img src="immagini/telefono-ricette.png" alt="Offline recipe book with saved recipes and link sharing" width="210">
+</p>
+<p align="center">
+  <img src="immagini/telefono-progressi.png" alt="Progress charts over 7, 30 or 90 days" width="210">
+  <img src="immagini/telefono-amici.png" alt="Optional Friends section with Moments, circle, consistency challenge and feed" width="210">
+  <img src="immagini/telefono-oled.png" alt="Zerva Home in pure black OLED theme" width="210">
 </p>
 
 ## What it solves

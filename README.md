@@ -33,16 +33,19 @@
 Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, progressi e, se vuoi, gli amici. Funziona sul telefono Android e dal browser, in italiano e in inglese, anche senza rete, e i tuoi dati restano privati finché non scegli tu di condividerli.
 
 <p align="center">
-  <img src="immagini/telefono-home.png" alt="Home di Zerva con prossimo allenamento, calorie del giorno e peso" width="190">
-  <img src="immagini/telefono-allena.png" alt="La sezione Allenamento con la settimana in corso e il programma principale" width="190">
-  <img src="immagini/telefono-scheda.png" alt="Dettaglio di una scheda di allenamento" width="190">
-  <img src="immagini/telefono-seduta.png" alt="Seduta guidata con timer di recupero" width="190">
+  <img src="immagini/telefono-home.png" alt="Home di Zerva con prossimo allenamento, calorie del giorno e peso" width="210">
+  <img src="immagini/telefono-allena.png" alt="La sezione Allenamento con la settimana in corso e il programma principale" width="210">
+  <img src="immagini/telefono-seduta.png" alt="Seduta guidata con timer di recupero" width="210">
 </p>
 <p align="center">
-  <img src="immagini/telefono-esercizio.png" alt="Dettaglio di un esercizio con modello anatomico e muscoli coinvolti" width="190">
-  <img src="immagini/telefono-alimentazione.png" alt="Diario alimentare con calorie, macro e pasti della giornata" width="190">
-  <img src="immagini/telefono-progressi.png" alt="Grafici dei progressi su 7, 30 o 90 giorni" width="190">
-  <img src="immagini/telefono-oled.png" alt="Home di Zerva nel tema nero puro OLED" width="190">
+  <img src="immagini/telefono-esercizio.png" alt="Dettaglio di un esercizio con modello anatomico e muscoli coinvolti" width="210">
+  <img src="immagini/telefono-alimentazione.png" alt="Diario alimentare con calorie, macro e pasti della giornata" width="210">
+  <img src="immagini/telefono-ricette.png" alt="Ricettario offline con ricette salvate e condivisione tramite link" width="210">
+</p>
+<p align="center">
+  <img src="immagini/telefono-progressi.png" alt="Grafici dei progressi su 7, 30 o 90 giorni" width="210">
+  <img src="immagini/telefono-amici.png" alt="Sezione Amici facoltativa con Momenti, cerchia, gara di costanza e feed" width="210">
+  <img src="immagini/telefono-oled.png" alt="Home di Zerva nel tema nero puro OLED" width="210">
 </p>
 
 ## Quali problemi risolve
