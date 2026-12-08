@@ -7,9 +7,10 @@
 <p align="center"><strong>Allenamento, cibo e progressi in un posto solo. Con calma, al tuo ritmo.</strong></p>
 
 <p align="center">
-  <a href="#stato-del-progetto"><img src="https://img.shields.io/badge/stato-in%20sviluppo-E8A33D" alt="Stato: in sviluppo"></a>
+  <a href="#stato-del-progetto"><img src="https://img.shields.io/badge/beta%20aperta-0.25.0-0F6B45" alt="Beta aperta 0.25.0"></a>
   <a href="https://zerva.dragolabs.it"><img src="https://img.shields.io/badge/web-zerva.dragolabs.it-0F6B45" alt="Web: zerva.dragolabs.it"></a>
   <img src="https://img.shields.io/badge/piattaforme-Android%20%C2%B7%20Web-0F6B45" alt="Piattaforme: Android e web">
+  <img src="https://img.shields.io/badge/lingue-Italiano%20%C2%B7%20English-0F6B45" alt="Lingue: Italiano e Inglese">
   <img src="https://img.shields.io/badge/iOS-in%20arrivo-lightgrey" alt="iOS in arrivo">
   <a href="../../commits"><img src="https://img.shields.io/github/last-commit/dragolab/zerva?label=ultimo%20aggiornamento" alt="Ultimo aggiornamento"></a>
   <a href="../../issues"><img src="https://img.shields.io/github/issues/dragolab/zerva?label=segnalazioni" alt="Segnalazioni aperte"></a>
@@ -29,7 +30,7 @@
 
 ---
 
-Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, progressi e, se vuoi, gli amici. Funziona sul telefono Android e dal browser, anche senza rete, e i tuoi dati restano privati finché non scegli tu di condividerli.
+Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, progressi e, se vuoi, gli amici. Funziona sul telefono Android e dal browser, in italiano e in inglese, anche senza rete, e i tuoi dati restano privati finché non scegli tu di condividerli.
 
 <p align="center">
   <img src="immagini/telefono-home.png" alt="Home di Zerva con prossimo allenamento, calorie del giorno e peso" width="190">
@@ -49,46 +50,48 @@ Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, p
 - **Un'app per ogni cosa.** Scheda in palestra su un'app, calorie su un'altra, progressi su un foglio, amici su un social. Zerva tiene tutto insieme, e ogni parte funziona anche da sola.
 - **Allenarsi senza un piano chiaro.** Schede con giornate, esercizi, serie, ripetizioni e recupero, e una seduta guidata che ti dice cosa fare e quanto riposare.
 - **Contare le calorie come un obbligo.** Il diario funziona anche senza obiettivi; fascia calorica e macro si attivano solo se li vuoi, e un dato mancante non viene mai scambiato per zero.
-- **Palestre senza campo.** Schede, sedute e diario si usano anche offline e si sincronizzano appena torna la rete.
+- **Palestre senza campo.** Schede, sedute, diario e ricettario si usano anche offline e si sincronizzano appena torna la rete.
 - **Condividere più del necessario.** Tutto è privato di base. Il social è facoltativo e prima di pubblicare vedi sempre un'anteprima e scegli chi può vedere.
 - **App che mettono fretta.** Niente pressioni: costanza misurata settimana per settimana, con traguardi che premiano la regolarità e non l'eccesso.
 
-## Cosa offrirà la versione stabile
+## Cosa offre Zerva
 
 ### Allenamento
-- Schede personali con giornate, luogo (casa o palestra), tempo a disposizione, esercizi, serie, ripetizioni o tempo e recupero; ogni modifica crea una nuova versione e le sedute passate restano com'erano.
-- Programma principale sempre in cima, con le giornate della settimana.
-- Catalogo di 623 esercizi originali con modello anatomico, istruzioni passo passo, errori comuni, sicurezza, muscoli coinvolti, attrezzi e alternative; preferiti.
-- Seduta guidata serie per serie, con carichi della volta precedente, timer di recupero con vibrazione e schermo sempre acceso.
-- Cronologia delle sedute e progressi per esercizio.
-- Proposta automatica di schede in base a obiettivo, esperienza, giorni, luogo e attrezzi, attivata solo dopo la revisione di professionisti.
-- Importazione e condivisione di schede, card riassuntiva da scaricare o pubblicare a fine seduta.
-- Luoghi personali e palestre con la loro attrezzatura, impostazioni personali delle macchine, note private.
+- Schede personali con giornate, giorni della settimana, luogo (casa o palestra), tempo a disposizione, esercizi, serie, ripetizioni o tempo e recupero; ogni modifica crea una nuova versione e le sedute passate restano com'erano.
+- Programma principale sempre in cima, con le giornate della settimana e lo spostamento di un singolo allenamento futuro senza modificare la scheda.
+- Catalogo di 623 esercizi originali con modello anatomico interattivo, istruzioni passo passo, errori comuni, sicurezza, muscoli coinvolti, attrezzi e alternative; preferiti.
+- Seduta guidata serie per serie, con carichi della volta precedente, RIR facoltativo, timer di recupero con vibrazione, schermo sempre acceso e continuità su più dispositivi («Continua qui»).
+- Cronologia delle sedute, progressi e massimale stimato per esercizio, segnali di progressione del carico.
+- Generatore guidato di schede (63 modelli, 756 combinazioni) in base a obiettivo, esperienza, giorni, luogo e attrezzi *(in attesa di revisione da parte di un preparatore atletico)*.
+- Condivisione e importazione di schede con link unico, codice QR o invio ad amici e cerchie, e card riassuntiva della seduta da scaricare (PNG) o condividere.
+- Luoghi personali con catalogo attrezzi e ricerca fra 15.972 palestre italiane.
 
 ### Alimentazione
-- Diario del giorno diviso in pasti personalizzabili, con acqua e totali che mostrano quanto i dati sono completi.
-- Ricerca degli alimenti, recenti, preferiti e lettura del codice a barre; alimenti personali e correzioni per uso privato.
-- Obiettivi di calorie e macro scelti da te, con pausa e ripresa; proposta guidata solo dopo revisione professionale.
-- Piano pasti settimanale con alternative, da confermare quando mangi davvero.
-- Ricettario con ricette salvate, copie personali e varianti, preparazione passo passo con più timer, liste della spesa.
+- Diario del giorno diviso in pasti personalizzabili, acqua con un tocco (anche con opzione giornata calda), bevande in ml o grammi e totali che mostrano quanto i dati sono completi.
+- Catalogo di 6.395 alimenti, recenti, preferiti, scanner del codice a barre (Open Food Facts) e alimenti personali.
+- Obiettivi di calorie, macro e acqua scelti da te o proposti in modo guidato con anteprima e conferma *(in attesa di revisione da parte di un dietista)*; il diario funziona anche senza obiettivi.
+- Piano pasti settimanale con alternative, da confermare quando mangi davvero, e lista della spesa dal piano o dalle ricette.
+- 311 ricette del catalogo e ricettario personale **offline**, copie personali, **varianti** (per esempio vegana o con porzione diversa), condivisione con link o QR e preparazione passo passo con più timer.
 
 ### Progressi e costanza
-- Grafici delle metriche registrate, aperti sugli ultimi 30 giorni.
-- Misure e foto del corpo in un diario privato, protetto da PIN o biometria se vuoi.
-- Costanza settimana dopo settimana, con traguardi dal Ferro al Diamante, e un riepilogo settimanale che distingue i giorni senza dati.
+- Grafici su 7, 30 o 90 giorni e calendario del mese per allenamenti, calorie, macro, micronutrienti, acqua e misure del corpo, distinguendo sempre i giorni senza dati dallo zero.
+- Costanza settimana dopo settimana con badge a 4, 12, 26 e 52 settimane, e card dei progressi di un esercizio con anteprima prima della condivisione.
+- *(In arrivo)* Foto del corpo in un diario privato, protetto da PIN o biometria.
 
-### Amici, facoltativo
-- Profilo, feed e post con un pubblico scelto ogni volta.
-- Cerchie di amici con eventi e gare di costanza, classifiche e traguardi.
-- Accesso ai tuoi progressi solo a chi lo concedi, blocchi e pausa del social in ogni momento.
+### Amici e cerchie, facoltativo
+- Spento all'inizio e attivabile, mettibile in pausa o eliminabile da solo in ogni momento.
+- Profilo pubblico o privato con richieste, un solo pulsante «Segui» (amici se vi seguite a vicenda), link e codice QR del profilo.
+- Feed e post fino a 10 foto, card dell'allenamento o dei progressi, Momenti da 24 ore, allenamenti insieme e calendari condivisi.
+- Cerchie come chat di gruppo (fino a 50 persone) con link d'invito, eventi, sondaggi e **gare di costanza** con bozze, obiettivi personali o comuni, classifica della cerchia e medaglie (gli altri vedono solo aderenza e premi, mai pesi, ripetizioni o diario).
+- Controllo su privacy, silenzia, limita, blocchi, parole silenziate, filtri per testi offensivi e analisi delle foto sensibili sul server (senza servizi esterni), segnalazioni con motivo, decisioni motivate e contestazioni.
 
 ### Ovunque
-- Home personalizzabile con le schede che ti servono, promemoria per allenamento, pasti e acqua, notifiche in un'unica casella.
-- Android, web su telefono, tablet e computer; iPhone più avanti.
-- Funziona offline e si sincronizza tra i dispositivi.
-- Tema chiaro e scuro, design Material 3 Expressive, vibrazione ai tocchi, animazioni che rispettano il movimento ridotto.
-- Aggiornamenti automatici con le novità spiegate in parole semplici e una guida per ogni funzione nuova.
-- Sessioni e dispositivi sotto controllo, esportazione dei dati e cancellazione dell'account con sette giorni per ripensarci.
+- Home e Progressi personalizzabili, 4 widget Android (prossimo allenamento, acqua con +1 bicchiere, settimana e serie, gara in corso), promemoria locali Android, notifiche push con ore di silenzio e avvisi cancellabili nell'app.
+- Android e web su telefono, tablet e computer; in italiano e in inglese; app dedicata per iPhone e smartwatch più avanti.
+- Funziona offline (cache, coda per diario, acqua, preferiti, piano dei pasti e misure, e ricettario completo) e si sincronizza tra i dispositivi.
+- Temi Chiaro, Scuro e Nero puro (OLED), design Material 3 Expressive, barra flottante sfocata, vibrazioni a cinque livelli, animazioni che rispettano il movimento ridotto.
+- Aggiornamenti automatici su Android con verifica SHA-256 e aggiornamenti OTA dentro l'app, con le novità raggruppate per versione e la guida iniziale.
+- Registrazione aperta (18+) con captcha calcolato sul dispositivo senza servizi esterni, informativa privacy e termini d'uso chiari, gestione delle sessioni e dei dispositivi, cambio email con codice, esportazione dei dati e cancellazione dell'account con sette giorni per ripensarci.
 
 <p align="center">
   <img src="immagini/pc-home.png" alt="Home di Zerva sul computer in tema chiaro con barra laterale" width="760">
@@ -100,18 +103,18 @@ Zerva è l'app di **Drago Labs** che mette insieme allenamento, alimentazione, p
 ## Stato del progetto
 
 > [!IMPORTANT]
-> **Zerva è in sviluppo (beta 0.17.4).** Le funzioni elencate sopra descrivono la versione stabile: arrivano un aggiornamento dopo l'altro e alcune parti possono ancora cambiare.
+> **Zerva è in beta aperta (versione 0.25.0).** La registrazione è libera (18+), senza codice d'invito. L'app è in evoluzione attiva: alcune parti possono ancora cambiare di aggiornamento in aggiornamento.
 
-Oggi la beta chiusa comprende account e accesso, gestione delle sessioni, export e cancellazione account, Home e Progressi personalizzabili con grafici e misure del corpo, schede personali, generatore guidato (756 combinazioni), sedute guidate con timer di recupero e RIR, progressione, catalogo di 623 esercizi, 15.972 palestre italiane, diario alimentare con 6.395 alimenti, scanner del codice a barre, 311 ricette con preparazione passo passo e lista della spesa, promemoria locali Android e tre temi (Chiaro, Scuro e Nero puro OLED). Restano in arrivo la revisione specialistica di motori e cataloghi, le foto del corpo protette, la sincronizzazione multi-dispositivo della seduta, la parte social facoltativa e iOS.
+Oggi la beta 0.25.0 include tutto quanto descritto sopra: account e sicurezza, allenamento completo con 623 esercizi, 63 modelli (756 combinazioni), sedute multi-dispositivo, card della seduta, spostamento di un allenamento e 15.972 palestre italiane; alimentazione con 6.395 alimenti, scanner del codice a barre, 311 ricette, varianti, ricettario offline e lista della spesa; condivisione di ricette e schede tramite link e QR; progressi, costanza e widget Android; parte social facoltativa con amici, post fino a 10 foto, Momenti, cerchie in chat, gare di costanza e moderazione; italiano e inglese, uso offline, notifiche push, aggiornamenti automatici Android e tre temi (Chiaro, Scuro, OLED).
 
-Per registrarsi serve un codice d'invito.
+Restano in arrivo: la revisione di un dietista e di un preparatore atletico per motori, dosi e cataloghi, le foto del corpo protette da PIN o biometria, la revisione indipendente di sicurezza e moderazione, l'app dedicata per iPhone (iOS) e quella per smartwatch (Wear OS).
 
 ## Come provarla
 
 - **Sito vetrina:** [zerva.dragolabs.it](https://zerva.dragolabs.it)
-- **Dal browser (app e accesso):** [app.zerva.dragolabs.it](https://app.zerva.dragolabs.it), su telefono, tablet o computer.
-- **Su Android:** scarica l'APK dalla [pagina delle versioni](../../releases), aprilo sul telefono e consenti l'installazione da quella fonte quando Android lo chiede. Gli aggiornamenti successivi arrivano da soli dentro l'app.
-- **iPhone:** non ancora disponibile.
+- **Dal browser (app e registrazione):** [app.zerva.dragolabs.it](https://app.zerva.dragolabs.it), su telefono, tablet o computer. Registrazione aperta (18+), senza codice d'invito.
+- **Su Android:** scarica l'APK dalla [pagina delle versioni](../../releases), aprilo sul telefono e consenti l'installazione da quella fonte quando Android lo chiede. Gli aggiornamenti successivi arrivano da soli dentro l'app (con verifica SHA-256 per gli APK e aggiornamenti OTA).
+- **iPhone:** usabile subito dal browser; app dedicata in programma.
 
 ## Versioni
 

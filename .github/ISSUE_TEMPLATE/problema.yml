@@ -36,7 +36,7 @@ body:
     id: versione
     attributes:
       label: Versione
-      description: La trovi in Home o in Account, per esempio «0.0.3 beta».
+      description: La trovi in Account › Informazioni su Zerva, per esempio «0.25.0».
   - type: textarea
     id: altro
     attributes:
